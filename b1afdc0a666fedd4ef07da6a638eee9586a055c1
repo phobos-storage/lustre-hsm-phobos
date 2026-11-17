@@ -81,6 +81,24 @@
       "parentUuid": "4737347d_f45ea59b",
       "revId": "b1afdc0a666fedd4ef07da6a638eee9586a055c1",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91702db4_739b8acc",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-11-17T07:38:42Z",
+      "side": 1,
+      "message": "This is changed in the `improve dry_run behavior` patch, to not care about defining custom user and group names.",
+      "parentUuid": "9ef406df_36915875",
+      "revId": "b1afdc0a666fedd4ef07da6a638eee9586a055c1",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
