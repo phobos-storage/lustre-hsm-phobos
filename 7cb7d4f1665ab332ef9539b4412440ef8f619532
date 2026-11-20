@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c6d0000_1f49f1fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019048
+      },
+      "writtenOn": "2026-11-20T15:20:09Z",
+      "side": 1,
+      "message": "Could be merged with the previous, but it\u0027s ok ig",
+      "revId": "7cb7d4f1665ab332ef9539b4412440ef8f619532",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
