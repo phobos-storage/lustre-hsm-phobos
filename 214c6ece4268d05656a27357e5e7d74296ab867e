@@ -22,6 +22,30 @@
       },
       "revId": "214c6ece4268d05656a27357e5e7d74296ab867e",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "452f1837_64258ab3",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-11-26T08:44:58Z",
+      "side": 1,
+      "message": "Yeah that\u0027s possible.",
+      "parentUuid": "ebcf4977_a3f472a9",
+      "range": {
+        "startLine": 420,
+        "startChar": 4,
+        "endLine": 420,
+        "endChar": 58
+      },
+      "revId": "214c6ece4268d05656a27357e5e7d74296ab867e",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
