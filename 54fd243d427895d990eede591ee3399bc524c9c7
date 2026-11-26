@@ -24,6 +24,30 @@
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b70eab6_973ab530",
+        "filename": "acceptance.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 1345,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-11-26T08:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "54c49bf3_43b3aa60",
+      "range": {
+        "startLine": 1345,
+        "startChar": 4,
+        "endLine": 1345,
+        "endChar": 42
+      },
+      "revId": "54fd243d427895d990eede591ee3399bc524c9c7",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "544074cb_8aaed509",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-11-20T15:16:38Z",
       "side": 1,
       "message": "nit: ordre alphabétique sur les options",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 78
+      },
+      "revId": "54fd243d427895d990eede591ee3399bc524c9c7",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c033e01f_40a6ff4a",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-11-26T08:32:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "544074cb_8aaed509",
       "range": {
         "startLine": 35,
         "startChar": 0,
