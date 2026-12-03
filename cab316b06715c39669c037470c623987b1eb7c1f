@@ -22,6 +22,30 @@
       },
       "revId": "cab316b06715c39669c037470c623987b1eb7c1f",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7909e56a_07f487f9",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-12-03T14:01:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e5fb0ba0_01c34ec7",
+      "range": {
+        "startLine": 247,
+        "startChar": 31,
+        "endLine": 247,
+        "endChar": 32
+      },
+      "revId": "cab316b06715c39669c037470c623987b1eb7c1f",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
