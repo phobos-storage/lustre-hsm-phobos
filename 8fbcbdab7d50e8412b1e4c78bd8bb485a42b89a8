@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82d135bc_73888629",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T08:46:28Z",
+      "side": 1,
+      "message": "pho_warn or pho_error",
+      "range": {
+        "startLine": 129,
+        "startChar": 16,
+        "endLine": 129,
+        "endChar": 21
+      },
+      "revId": "8fbcbdab7d50e8412b1e4c78bd8bb485a42b89a8",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
