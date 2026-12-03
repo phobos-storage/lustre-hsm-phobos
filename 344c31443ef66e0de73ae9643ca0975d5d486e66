@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "900613b9_94460bbe",
+        "filename": "acceptance.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 1288,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T10:13:35Z",
+      "side": 1,
+      "message": "suggest: restore the recovered file and make a diff with the original content",
+      "range": {
+        "startLine": 1287,
+        "startChar": 4,
+        "endLine": 1288,
+        "endChar": 75
+      },
+      "revId": "344c31443ef66e0de73ae9643ca0975d5d486e66",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
