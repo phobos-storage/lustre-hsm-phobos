@@ -22,6 +22,30 @@
       },
       "revId": "6ebc1bc3ec9f4287d616097bb35b2c426ae926b7",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dab21625_6763e18c",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-12-03T14:00:16Z",
+      "side": 1,
+      "message": "Changed for -ENOENT in a later patch.",
+      "parentUuid": "c5abf43e_03a78f97",
+      "range": {
+        "startLine": 181,
+        "startChar": 13,
+        "endLine": 181,
+        "endChar": 19
+      },
+      "revId": "6ebc1bc3ec9f4287d616097bb35b2c426ae926b7",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
