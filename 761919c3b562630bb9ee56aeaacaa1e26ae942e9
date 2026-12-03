@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a67d39f8_405797e5",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-12-03T13:52:16Z",
+      "side": 1,
+      "message": "Ok, that\u0027s not what was decided before..\nIn the end of the stack, invalid user is changed to root and invalid group got fallbacks (which goes down to primary group of the user). Is it sufficient enough? Seems like the same behavior to me (fallbacks to root:root if nothing goes well).",
+      "parentUuid": "8a02815b_ac63ef94",
+      "range": {
+        "startLine": 124,
+        "startChar": 8,
+        "endLine": 124,
+        "endChar": 14
+      },
+      "revId": "761919c3b562630bb9ee56aeaacaa1e26ae942e9",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2b20313c_c6c486ad",
         "filename": "src/cmd/recover.c",
         "patchSetId": 3
@@ -37,6 +61,30 @@
       "writtenOn": "2026-12-03T09:01:05Z",
       "side": 1,
       "message": "suggest: in the error add \"use -p to specify the destination path\"",
+      "range": {
+        "startLine": 139,
+        "startChar": 12,
+        "endLine": 139,
+        "endChar": 24
+      },
+      "revId": "761919c3b562630bb9ee56aeaacaa1e26ae942e9",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fae2cff_566c34ab",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-12-03T13:52:16Z",
+      "side": 1,
+      "message": "Done in a later patch.",
+      "parentUuid": "2b20313c_c6c486ad",
       "range": {
         "startLine": 139,
         "startChar": 12,
