@@ -32,18 +32,19 @@
 #define XATTR_TRUSTED_FUID_XATTR_DEFAULT "trusted.hsm_fuid"
 
 #define USAGE                                                                 \
-    "Usage: %s [option] <src>\n"                                              \
+    "Usage: %s [option] <mnt> <src>\n"                                        \
     "    Tool which recovers a file from the backend to Lustre.\n"            \
     "\n"                                                                      \
     "Arguments:\n"                                                            \
-    "    <src>                   Object ID to recover.\n"                     \
+    "    <mnt>                   Mount point.\n"                              \
+    "    <src>                   Object FID to recover.\n"                    \
     "\n"                                                                      \
     "Options:\n"                                                              \
     "    -d, --dry-run           Simulate recovery without making changes.\n" \
-    "    -g, --group <group>     Specify a group for the object owner.\n"     \
-    "    -p, --path <new_path>   Specify a new path for the object.\n"        \
-    "    -u, --user <user>       Specify an owner for the object.\n"          \
-    "    -x, --fuid-xattr <name> Specify the xattr storing the object id.\n"  \
+    "    -g, --group <group>     Specify a group for the file owner.\n"       \
+    "    -p, --path <new_path>   Specify a new path for the file.\n"          \
+    "    -u, --user <user>       Specify an owner for the file.\n"            \
+    "    -x, --fuid-xattr <name> Specify the xattr storing the file ID.\n"    \
     "\n"                                                                      \
     "Help:\n"                                                                 \
     "    -h, --help              Print this message.\n"                       \
@@ -158,7 +159,7 @@ static int retrieve_user(struct stat *inode, struct pho_xfer_desc *xfer,
         if (pwd)
             inode->st_uid = pwd->pw_uid;
         else
-            pho_info("failed to retrieve user '%s', will use 'root' instead",
+            pho_warn("failed to retrieve user '%s', will use 'root' instead",
                      username);
     }
 
@@ -257,7 +258,7 @@ static int make_parent_dirs(const char *path)
 
     for (cur = strchr(dup_path + 1, '/'); cur; cur = strchr(cur + 1, '/')) {
         *cur = '\0';
-        if (mkdir(dup_path, 0755) == -1 && errno != EEXIST) {
+        if (mkdir(dup_path, 0750) == -1 && errno != EEXIST) {
             rc = -errno;
             pho_error(rc, "failed to create directory '%s'", dup_path);
             break;
@@ -319,7 +320,7 @@ void print_version(const char *prog_name) {
 }
 
 int recover_object(int dry_run, char *new_path, char *user, char *group,
-                   char *object_id) {
+                   char *fid) {
     struct pho_xfer_target xtgt = {};
     struct pho_xfer_desc xfer = {};
     char objid[MAXNAMLEN];
@@ -332,7 +333,7 @@ int recover_object(int dry_run, char *new_path, char *user, char *group,
     xtgt.xt_objid = objid;
     xfer.xd_targets = &xtgt;
     xfer.xd_ntargets = 1;
-    rc = retrieve_usermd(&xfer, objid, object_id);
+    rc = retrieve_usermd(&xfer, objid, fid);
     if (rc)
         return rc;
 
@@ -353,7 +354,7 @@ int recover_object(int dry_run, char *new_path, char *user, char *group,
     else
         printf("recovering ");
 
-    printf("object '%s' to path '%s' ", object_id, path);
+    printf("object '%s' to path '%s' ", fid, path);
     printf("(user: %u, group: %u)\n", inode.st_uid, inode.st_gid);
 
     if (!dry_run)
@@ -365,7 +366,7 @@ int recover_object(int dry_run, char *new_path, char *user, char *group,
 }
 
 int main(int argc, char *argv[]) {
-    char *object_id = NULL;
+    char *object_fid = NULL;
     char *mount_pt = NULL;
     char *new_path = NULL;
     char *group = NULL;
@@ -423,7 +424,7 @@ int main(int argc, char *argv[]) {
         exit(EXIT_FAILURE);
     }
     mount_pt = argv[optind++];
-    object_id = argv[optind];
+    object_fid = argv[optind];
 
     rc = llapi_search_fsname(mount_pt, fs_name);
     if (rc < 0) {
@@ -432,7 +433,7 @@ int main(int argc, char *argv[]) {
         return -rc;
     }
 
-    rc = recover_object(dry_run, new_path, user, group, object_id);
+    rc = recover_object(dry_run, new_path, user, group, object_fid);
 
     return rc ? -rc : EXIT_SUCCESS;
 }

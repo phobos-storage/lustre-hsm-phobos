@@ -1253,6 +1253,8 @@ function test_recover()
     local file6="$test_dir/dir6/file6"
     local fid6=$(create_file "$file6")
 
+    local orig_hash=$(sha256sum < "$file1" | awk '{print $1}')
+
     groupadd tasty
     groupadd tacos
     useradd -g tasty -MN crousty
@@ -1280,6 +1282,10 @@ function test_recover()
         error "'$file1' group should not have been changed"
     get_xattr_value "$file1" hsm_fuid | grep -F "${FSNAME}:${fid1}" ||
         error "'$file1' object id should be stored in 'trusted.hsm_fuid'"
+    rest_hash=$(sha256sum < "$file1" | awk '{print $1}')
+    if [[ "$orig_hash" != "$rest_hash" ]]; then
+        error "Recovering should have retrieved identical data for '$file1'"
+    fi
 
     # Recover with a custom fuid xattr name
     ct_recover -x trusted.test_xattr "$test_dir" "$fid7" ||
