@@ -48,6 +48,30 @@
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c18c7e6_9bdf8c92",
+        "filename": "acceptance.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T08:41:41Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "6ec30c83_b32c74b0",
+      "range": {
+        "startLine": 457,
+        "startChar": 4,
+        "endLine": 457,
+        "endChar": 31
+      },
+      "revId": "29f41886e00c5bb0c0d3668c753bc566d571f376",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3ec18ef5_57a8ead6",

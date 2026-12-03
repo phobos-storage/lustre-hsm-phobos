@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6fbf75cc_6eb568eb",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T08:41:41Z",
+      "side": 1,
+      "message": "major: missing mount point in args",
+      "range": {
+        "startLine": 26,
+        "startChar": 24,
+        "endLine": 26,
+        "endChar": 29
+      },
+      "revId": "0a8f90c79681b59f007c062d6d67c1749a457f2e",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f5344bb_ea92faca",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T08:41:41Z",
+      "side": 1,
+      "message": "major: pho_error writes the newline",
+      "range": {
+        "startLine": 100,
+        "startChar": 60,
+        "endLine": 100,
+        "endChar": 62
+      },
+      "revId": "0a8f90c79681b59f007c062d6d67c1749a457f2e",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db783a52_77fd2cff",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T08:41:41Z",
+      "side": 1,
+      "message": "major: this is a FID not an OID.",
+      "range": {
+        "startLine": 130,
+        "startChar": 68,
+        "endLine": 130,
+        "endChar": 77
+      },
+      "revId": "0a8f90c79681b59f007c062d6d67c1749a457f2e",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
