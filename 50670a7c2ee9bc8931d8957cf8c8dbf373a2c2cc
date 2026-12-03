@@ -22,6 +22,30 @@
       },
       "revId": "50670a7c2ee9bc8931d8957cf8c8dbf373a2c2cc",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f734f5c5_d0951221",
+        "filename": "acceptance.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 1283,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-12-03T13:46:35Z",
+      "side": 1,
+      "message": "Changed in a later patch to use traps.",
+      "parentUuid": "b82de9fa_5e212285",
+      "range": {
+        "startLine": 1283,
+        "startChar": 4,
+        "endLine": 1283,
+        "endChar": 34
+      },
+      "revId": "50670a7c2ee9bc8931d8957cf8c8dbf373a2c2cc",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
