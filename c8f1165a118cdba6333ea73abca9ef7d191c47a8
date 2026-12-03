@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61796dad_9b9640c8",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T09:08:29Z",
+      "side": 1,
+      "message": "I know I\u0027m asking a lot from Phobos here but in a perfect world we only want to undelete an object if there are no live version. Do you think we could check for ENOENT here instead of calling undelete unconditionnaly?",
+      "range": {
+        "startLine": 81,
+        "startChar": 4,
+        "endLine": 81,
+        "endChar": 12
+      },
+      "revId": "c8f1165a118cdba6333ea73abca9ef7d191c47a8",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
