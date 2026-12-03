@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5fb0ba0_01c34ec7",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T10:10:51Z",
+      "side": 1,
+      "message": "maybe not readable by everyone",
+      "range": {
+        "startLine": 247,
+        "startChar": 31,
+        "endLine": 247,
+        "endChar": 32
+      },
+      "revId": "cab316b06715c39669c037470c623987b1eb7c1f",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
