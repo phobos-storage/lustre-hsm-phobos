@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a02815b_ac63ef94",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T09:01:05Z",
+      "side": 1,
+      "message": "minor: there is a difference in behavior between -u and -g. An invalid group will cause the program to fail but an invalid user won\u0027t. The behavior should be the same. Either ignore with a warning or fail. When the user in the DB is invalid, then using root seems like a good option.",
+      "range": {
+        "startLine": 124,
+        "startChar": 8,
+        "endLine": 124,
+        "endChar": 14
+      },
+      "revId": "761919c3b562630bb9ee56aeaacaa1e26ae942e9",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b20313c_c6c486ad",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-03T09:01:05Z",
+      "side": 1,
+      "message": "suggest: in the error add \"use -p to specify the destination path\"",
+      "range": {
+        "startLine": 139,
+        "startChar": 12,
+        "endLine": 139,
+        "endChar": 24
+      },
+      "revId": "761919c3b562630bb9ee56aeaacaa1e26ae942e9",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
