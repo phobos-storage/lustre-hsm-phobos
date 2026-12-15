@@ -48,6 +48,30 @@
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "914094b2_3f3ac915",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-15T09:46:26Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "a67d39f8_405797e5",
+      "range": {
+        "startLine": 124,
+        "startChar": 8,
+        "endLine": 124,
+        "endChar": 14
+      },
+      "revId": "761919c3b562630bb9ee56aeaacaa1e26ae942e9",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b20313c_c6c486ad",
