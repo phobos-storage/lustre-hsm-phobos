@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4552e07_b09303ec",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-15T09:55:38Z",
+      "side": 1,
+      "message": "nit: this is not the identifier of the object but of the file to recover. You could say: `Lustre FID of the file to recover`. At some point, we sould also support the path and do a path2fid to make it easier to use.",
+      "range": {
+        "startLine": 40,
+        "startChar": 33,
+        "endLine": 40,
+        "endChar": 39
+      },
+      "revId": "f2923026f7753d1a95902d7552416c8ec07051c8",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c97cbe4_75dda28e",
+        "filename": "src/lhsm-phobos/recover.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-15T09:55:38Z",
+      "side": 1,
+      "message": "nit: same remark as in the usage. This is the file\u0027s FID not the object\u0027s",
+      "range": {
+        "startLine": 436,
+        "startChar": 56,
+        "endLine": 436,
+        "endChar": 63
+      },
+      "revId": "f2923026f7753d1a95902d7552416c8ec07051c8",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
