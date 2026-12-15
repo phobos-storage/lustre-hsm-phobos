@@ -46,6 +46,30 @@
       },
       "revId": "c8f1165a118cdba6333ea73abca9ef7d191c47a8",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28f33aa9_498cc51a",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1019142
+      },
+      "writtenOn": "2026-12-15T09:49:44Z",
+      "side": 1,
+      "message": "Yes, if the object does not exist it will likely return ENOENT and work as expected. What I was wondering was whether we could avoid a DB issue for instance to trigger an undelete.\n\nSomething like this:\n```C\nrc \u003d phobos_getmd(xfer, 1);\nif (!rc)\n    return 0;\n\nif (rc !\u003d -ENOENT)\n    return rc;\n\n// continue with deprecated version\n```",
+      "parentUuid": "043aaafa_e180579c",
+      "range": {
+        "startLine": 81,
+        "startChar": 4,
+        "endLine": 81,
+        "endChar": 12
+      },
+      "revId": "c8f1165a118cdba6333ea73abca9ef7d191c47a8",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
