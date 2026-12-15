@@ -70,6 +70,30 @@
       },
       "revId": "c8f1165a118cdba6333ea73abca9ef7d191c47a8",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fe8d618_ce715293",
+        "filename": "src/cmd/recover.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1017196
+      },
+      "writtenOn": "2026-12-15T09:58:07Z",
+      "side": 1,
+      "message": "Acknowledged, will manage it in next patches.",
+      "parentUuid": "28f33aa9_498cc51a",
+      "range": {
+        "startLine": 81,
+        "startChar": 4,
+        "endLine": 81,
+        "endChar": 12
+      },
+      "revId": "c8f1165a118cdba6333ea73abca9ef7d191c47a8",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
